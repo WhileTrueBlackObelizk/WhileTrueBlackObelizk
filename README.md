@@ -18,45 +18,15 @@ Mir ist wichtig, dass Code getestet, nachvollziehbar dokumentiert und per CI abg
 
 ### Ausgewählte Projekte
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/WhileTrueBlackObelizk/coachcrew-agents">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/cards/coachcrew-dark.svg">
-          <img alt="coachcrew-agents: Multi-Agent-Pipeline mit LangGraph, Python, FastAPI, 480+ Tests" src="assets/cards/coachcrew-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/WhileTrueBlackObelizk/securevault">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/cards/securevault-dark.svg">
-          <img alt="securevault: Passwort-Manager mit Spring Boot 3, AES-256-GCM, JWT und BCrypt" src="assets/cards/securevault-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/WhileTrueBlackObelizk/shared-workspace-mcp">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/cards/shared-workspace-mcp-dark.svg">
-          <img alt="shared-workspace-mcp: MCP-Server für gemeinsamen Speicher und Übergaben zwischen KI-Agenten" src="assets/cards/shared-workspace-mcp-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/WhileTrueBlackObelizk/ap2-lerntool">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/cards/ap2-lerntool-dark.svg">
-          <img alt="ap2-lerntool: Prüfungstrainer für Fachinformatiker mit SQL-Übungen per WebAssembly" src="assets/cards/ap2-lerntool-light.svg" width="100%">
-        </picture>
-      </a>
-      <p align="center"><a href="https://whiletrueblackobelizk.github.io/ap2-lerntool/">▶ Live-Demo öffnen</a></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://github.com/WhileTrueBlackObelizk/coachcrew-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/coachcrew-dark.svg"><img alt="coachcrew-agents: Multi-Agent-Pipeline mit LangGraph, Python, FastAPI, 480+ Tests" src="assets/cards/coachcrew-light.svg" width="49%"></picture></a>
+<a href="https://github.com/WhileTrueBlackObelizk/securevault"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/securevault-dark.svg"><img alt="securevault: Passwort-Manager mit Spring Boot 3, AES-256-GCM, JWT und BCrypt" src="assets/cards/securevault-light.svg" width="49%"></picture></a>
+<br>
+<a href="https://github.com/WhileTrueBlackObelizk/shared-workspace-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/shared-workspace-mcp-dark.svg"><img alt="shared-workspace-mcp: MCP-Server für gemeinsamen Speicher und Übergaben zwischen KI-Agenten" src="assets/cards/shared-workspace-mcp-light.svg" width="49%"></picture></a>
+<a href="https://github.com/WhileTrueBlackObelizk/ap2-lerntool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ap2-lerntool-dark.svg"><img alt="ap2-lerntool: Prüfungstrainer für Fachinformatiker mit SQL-Übungen per WebAssembly" src="assets/cards/ap2-lerntool-light.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">▶ <a href="https://whiletrueblackobelizk.github.io/ap2-lerntool/">AP2-Lerntool live ausprobieren</a></p>
 
 <details>
 <summary><b>Weitere Projekte</b></summary>
