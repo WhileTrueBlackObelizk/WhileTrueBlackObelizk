@@ -11,6 +11,13 @@ Mir ist wichtig, dass Code getestet, nachvollziehbar dokumentiert und per CI abg
 
 🔎 **Ab Februar 2027 offen für eine Stelle als Junior-Entwickler** – Region Stuttgart oder remote.
 
+**Auf einen Blick**
+
+- 🧪 **Testen gehört dazu:** 480+ automatisierte Tests und 97 % Coverage in [coachcrew-agents](https://github.com/WhileTrueBlackObelizk/coachcrew-agents), dazu GitHub-Actions-CI bei coachcrew-agents, securevault und shared-workspace-mcp.
+- 🔐 **Security-Grundlagen in der Praxis:** AES-256-GCM, JWT, BCrypt und Trivy-Scan im CI bei [securevault](https://github.com/WhileTrueBlackObelizk/securevault) – mit ehrlich dokumentiertem Sicherheitsmodell.
+- 🤖 **KI-Agenten, die nicht umfallen:** Multi-Agent-Pipeline mit Retry, Fallback und Chaos-Tests (LangGraph) und ein eigener MCP-Server mit rund 45 Tools.
+- 🌍 **Live:** Das [AP2-Lerntool](https://whiletrueblackobelizk.github.io/ap2-lerntool/) mit über 900 Prüfungsaufgaben läuft live im Browser, ohne Konto und ohne Installation.
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Suren_Frey-C8102E?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surenfrey)
 [![Website](https://img.shields.io/badge/Web-surenfrey.de-C8102E?style=flat-square&logo=googlechrome&logoColor=white)](https://surenfrey.de)
 
@@ -20,7 +27,7 @@ Mir ist wichtig, dass Code getestet, nachvollziehbar dokumentiert und per CI abg
 
 <p align="center">
 <a href="https://github.com/WhileTrueBlackObelizk/coachcrew-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/coachcrew-dark.svg"><img alt="coachcrew-agents: Multi-Agent-Pipeline mit LangGraph, Python, FastAPI, 480+ Tests" src="assets/cards/coachcrew-light.svg" width="49%"></picture></a>
-<a href="https://github.com/WhileTrueBlackObelizk/securevault"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/securevault-dark.svg"><img alt="securevault: Passwort-Manager mit Spring Boot 3, AES-256-GCM, JWT und BCrypt" src="assets/cards/securevault-light.svg" width="49%"></picture></a>
+<a href="https://github.com/WhileTrueBlackObelizk/securevault"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/securevault-dark.svg"><img alt="securevault: Passwort-Manager mit Spring Boot 3, AES-256-GCM-Verschlüsselung, JWT und BCrypt" src="assets/cards/securevault-light.svg" width="49%"></picture></a>
 <br>
 <a href="https://github.com/WhileTrueBlackObelizk/shared-workspace-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/shared-workspace-mcp-dark.svg"><img alt="shared-workspace-mcp: MCP-Server für gemeinsamen Speicher und Übergaben zwischen KI-Agenten" src="assets/cards/shared-workspace-mcp-light.svg" width="49%"></picture></a>
 <a href="https://github.com/WhileTrueBlackObelizk/ap2-lerntool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ap2-lerntool-dark.svg"><img alt="ap2-lerntool: Prüfungstrainer für Fachinformatiker mit SQL-Übungen per WebAssembly" src="assets/cards/ap2-lerntool-light.svg" width="49%"></picture></a>
@@ -63,6 +70,10 @@ Mir ist wichtig, dass Code getestet, nachvollziehbar dokumentiert und per CI abg
 - **KI & Automatisierung:** LangGraph · Model Context Protocol (MCP) · KI-Agenten · n8n
 
 ---
+
+### Lass uns sprechen
+
+Du suchst einen Junior-Entwickler, der sauber testet und sich schnell in Neues einarbeitet? Schreib mir gern auf [LinkedIn](https://www.linkedin.com/in/surenfrey) – ich freue mich über jede Nachricht.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WhileTrueBlackObelizk/WhileTrueBlackObelizk/output/github-contribution-grid-snake-dark.svg">
