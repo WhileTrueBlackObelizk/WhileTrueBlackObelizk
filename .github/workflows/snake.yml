@@ -17,7 +17,7 @@ jobs:
     
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
         
       - name: Generate snake.svg with retry logic
         id: snake-generation
@@ -26,8 +26,8 @@ jobs:
         with:
           github_user_name: WhileTrueBlackObelizk
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#c8102e&color_dots=#f3e8ec,#f2a7b8,#e05a78,#c8102e,#7a0c22
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#f1305a&color_dots=#22121c,#540c21,#9d0b23,#db112a,#f10c49
             
       - name: Retry snake generation if failed
         if: steps.snake-generation.outcome == 'failure'
@@ -35,8 +35,8 @@ jobs:
         with:
           github_user_name: WhileTrueBlackObelizk
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#c8102e&color_dots=#f3e8ec,#f2a7b8,#e05a78,#c8102e,#7a0c22
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#f1305a&color_dots=#22121c,#540c21,#9d0b23,#db112a,#f10c49
             
       - name: Push snake.svg to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
